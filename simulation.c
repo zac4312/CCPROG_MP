@@ -1,3 +1,7 @@
+#include <math.h>
+#include <stdio.h>
+#include <strings.h>
+
 //*Note: <> is placeholder for the value and does not denote a parameter.
 
 /*

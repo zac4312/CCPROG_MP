@@ -96,10 +96,7 @@ int full_root_trick(int radicand, int index)
 
     nth = 1.00 / index; // makes 1/index which is = index root of x
     nthRoot = pow(radicand, nth); // does: nth root of radicand
-
-    for (i=2; i<=index; i++) { // does root of radical to the power of index via looping root * root
-        nthPower = nthRoot * nthRoot;
-    }
+    nthPower = pow(nthRoot, index); 
             
     hold = radicand;
     for (i=1; hold != 0; i++) { // gets how many digits make up the radicand to determin length
@@ -133,7 +130,7 @@ int full_root_trick(int radicand, int index)
     same as Division Trick in tutorial.c but: will not loop for user input and returns result
 
     Pre-condition:
-        - dividend and divisor must be positive integer
+         - dividend and divisor must be positive integer
         - divisor can only be a 1-digit integer
    
     @return int result of Trick
@@ -147,6 +144,9 @@ int result_only_division_trick(int dividend, int divisor)
     int quotient, remainder;
     int result;
     int isolator; // removes the left most digit   
+    
+    remainder = 0;
+    result = 0; 
 
     holder = dividend;  
     for (i=1; holder!= 0; i++) { //divides dividend by 10 until it can no longer be divided

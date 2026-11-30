@@ -89,19 +89,7 @@ void root_trick()
         printf("Index = ");
         scanf("%d", &index);
 
-        //Input Validation 
-        if (radicand < 0) { 
-            printf("Enter a Positive Radicand\n");
-            printf("Radicand = ");
-            scanf("%d", &new_radicand);
-            radicand = new_radicand;
-        }
-         if (index < 0) {
-            printf("Enter a Positive Index\n");
-            printf("Index = ");
-            scanf("%d", &new_index);
-            index = new_index;
-        }
+        //Input Validation  
         if (index < 2) {
             printf("Index Must at least be = 2\n");
             printf("Index = ");
@@ -147,8 +135,7 @@ void tutorial()
     loop = 1;
     while (loop == 1) {
         printf("====================\n");
-        printf(
-                "Tutorial Menu\n");
+        printf("Tutorial Menu\n");
         printf("====================\n");
 
         printf("1 - Divide Trick\n");
